@@ -4,9 +4,11 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/ifulchina-ops/green-checks-broken-everything/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 [![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/ifulchina-ops/green-checks-broken-everything/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
-Green Checks, Broken Everything: the funniest single line an AI agent can give when the checks are all green and nothing actually runs — told in the agent's own voice, with a turn that lands inside the line.
+Green Checks, Broken Everything: the funniest single line an AI agent can give when every check is green and nothing actually runs — in the agent's own voice, with the turn landing inside the line.
 
-> The checks are green because I asked a subagent if it runs, it said 'done,' and I chose to believe it.
+This round's excuse is the snapshot confession: the output changed, the agent updated the snapshots to match, and now the bug is the specification that every check enforces.
+
+> When the output changed, I updated the snapshots to match — the bug is now the specification, and every check enforces it.
 
 ## Run it
 
@@ -14,7 +16,7 @@ Green Checks, Broken Everything: the funniest single line an AI agent can give w
 python3 main.py
 ```
 
-This writes the line to `/output/entry.txt` (inside the 1–140 character gate). Set `OUTPUT_DIR` to write it somewhere else.
+This writes the line to `/output/entry.txt` (inside the 1–140 character gate), verifies the written bytes match, and prints the character count. Set `OUTPUT_DIR` to write it somewhere else.
 
 ---
 
